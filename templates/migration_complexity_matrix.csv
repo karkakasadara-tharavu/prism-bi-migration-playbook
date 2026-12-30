@@ -1,0 +1,7 @@
+report_id,legacy_platform,domain,asset_type,runs_last_90d,table_count,custom_sql_flag,rls_required,complexity_tier,disposition,target_pattern
+MSTR-001,MicroStrategy,Commercial,Multi-Layer Document,1420,6,No,Yes,High,Modernize,Direct Lake Semantic Model + Thin Report
+MSTR-002,MicroStrategy,Commercial,Standard Grid Report,890,3,No,Yes,Medium,Consolidate,Merge into Commercial Core Report
+MSTR-003,MicroStrategy,Finance,Pixel-Perfect Invoice,310,4,Yes,Yes,High,Modernize,Power BI Paginated Report
+MSTR-004,MicroStrategy,Supply Chain,Ad-Hoc Copy,0,2,No,No,Low,Retire,Archive & Decommission
+COG-001,Cognos,Operations,Bursting Report,540,5,Yes,Yes,High,Modernize,Direct Lake + Power BI Subscriptions
+COG-002,Cognos,Operations,Summary Dashboard,12,2,No,No,Low,Retire,Replace with Core Operations Dashboard
